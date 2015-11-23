@@ -57,5 +57,6 @@ This document outlines the bioinformatic processing steps that were used in Sass
 * **b.** maximum likelihood search and bootstrapping: `raxmlHPC-HYBRID -T 4 -n result -s infile.txt -q part.txt -p 12345 -x 12345 -N 1000 -c 25 -f a -m GTRCAT` [see infile and part.txt file]
 * **c.** parsimony search: `paup> HSearch addSeq=random nreps=100 rseed=725638180`
 * **d.** parsimony bootstrap: `paup> Bootstrap nreps=1000 seed=1486916772 / nreps=10`
-
+* **d.** maximum likelihood gene trees and gene tree bootsrapping: `runRaxml1000boot.pl`
+* **d.** ASTRAL-II: `java -Xmx8000M -jar astral.4.7.8.jar -i best309trees.txt -b bs_paths -r 1000`
 
