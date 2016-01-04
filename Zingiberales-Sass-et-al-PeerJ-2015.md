@@ -36,7 +36,7 @@ This document outlines the bioinformatic processing steps that were used in Sass
 * **a.** `1PreCleanup.pl` (https://github.com/MVZSEQ/denovoTargetCapturePhylogenomics)
 * **b.** `2ScrubReads.pl` (https://github.com/MVZSEQ/denovoTargetCapturePhylogenomics)
 * **c.** `perl uZingNucAlignFix_140923_famx.pl -Z famx.final.fasta`
-* **d.** `postAlignFixMapsemble.pl -L LIBX -Z anything` (this script relies on 7recipBlasting.pl written by Sonal Singhal found here http://arxiv.org/abs/1211.1737)
+* **d.** `postAlignFixMapsemble.pl -L LIBX -Z anything` (this script relies on 7recipBlasting.pl written by Sonal Singhal for: Singhal S. 2013. _De_ _novo_ transcriptomic analyses for non-model organisms: an evaluation of methods across a multi-species data set. _Molecular Ecology Resources_ 13:403-416.)
 * **e.** `uZingSNPCall_150128.pl`
 * **f.** `uZingGATK2Fa_150129.pl`
 
